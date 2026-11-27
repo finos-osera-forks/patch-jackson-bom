@@ -53,18 +53,18 @@ members:
 repositories:
   patch-jackson-databind:
     - com.fasterxml.jackson.core:jackson-databind@2.9.10.8
-  patch-jackson-annotations:
-    - com.fasterxml.jackson.core:jackson-annotations@2.9.10
-  patch-jackson-core:
-    - com.fasterxml.jackson.core:jackson-core@2.9.10
-  patch-jackson-dataformat-xml:
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-xml@2.9.10
   patch-jackson-dataformats-binary:
     - com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.9.10
     - com.fasterxml.jackson.dataformat:jackson-dataformat-cbor@2.9.10
     - com.fasterxml.jackson.dataformat:jackson-dataformat-ion@2.9.10
     - com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf@2.9.10
     - com.fasterxml.jackson.dataformat:jackson-dataformat-smile@2.9.10
+  patch-jackson-annotations:
+    - com.fasterxml.jackson.core:jackson-annotations@2.9.10
+  patch-jackson-core:
+    - com.fasterxml.jackson.core:jackson-core@2.9.10
+  patch-jackson-dataformat-xml:
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-xml@2.9.10
   patch-jackson-dataformats-text:
     - com.fasterxml.jackson.dataformat:jackson-dataformat-csv@2.9.10
     - com.fasterxml.jackson.dataformat:jackson-dataformat-properties@2.9.10
