@@ -72,21 +72,21 @@ repositories:
     - com.fasterxml.jackson.core:jackson-core
   patch-jackson-databind:
     - com.fasterxml.jackson.core:jackson-databind
-  patch-jackson-dataformats-text:
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-csv
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-properties
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-toml
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-yaml
-  patch-jackson-annotations:
-    - com.fasterxml.jackson.core:jackson-annotations
-  patch-jackson-dataformat-xml:
-    - com.fasterxml.jackson.dataformat:jackson-dataformat-xml
   patch-jackson-dataformats-binary:
     - com.fasterxml.jackson.dataformat:jackson-dataformat-avro
     - com.fasterxml.jackson.dataformat:jackson-dataformat-cbor
     - com.fasterxml.jackson.dataformat:jackson-dataformat-ion
     - com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf
     - com.fasterxml.jackson.dataformat:jackson-dataformat-smile
+  patch-jackson-annotations:
+    - com.fasterxml.jackson.core:jackson-annotations
+  patch-jackson-dataformat-xml:
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-xml
+  patch-jackson-dataformats-text:
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-csv
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-properties
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-toml
+    - com.fasterxml.jackson.dataformat:jackson-dataformat-yaml
   patch-jackson-datatype-hibernate:
     - com.fasterxml.jackson.datatype:jackson-datatype-hibernate4
     - com.fasterxml.jackson.datatype:jackson-datatype-hibernate5-jakarta
